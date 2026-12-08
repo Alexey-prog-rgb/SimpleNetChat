@@ -39,40 +39,12 @@ public class ChatServerImpl implements ChatServer {
         if(client == null){
             return;
         }
-
-        log.log("Server, addClient call for " + client + "\n");
-        // Ожидание сообщения от клиента.
-        try(BufferedReader reader = new BufferedReader(new InputStreamReader(client.getInputStream()));
-            OutputStreamWriter writer = new OutputStreamWriter(client.getOutputStream())){
-            // Сообщение от клиента в формате JSON.
-            String message = reader.readLine();
-            log.log("Server, addClient read message: " + message + "\n");
-
-            // Парсинг сообщения.
-            ChatMessage msg = mapper.readValue(message, ChatMessage.class);
-
-            // Проверка на приветствие - id == -1
-            if(msg.getId() != -1){
-                log.log("Error: client sent not hello-message (id != -1): " + msg.getId() + "\n");
-                client.close();
-                return;
-            }
-            log.log("Server, addClient: this messae is hello-message\n");
-
-            // Отправка id клиенту.
-            ChatMessage answer = new ChatMessage(userIdCounter.getAndIncrement(), "", "", LocalTime.now().toString());
-            writer.write(answer.toJson() + "\n");
-            writer.flush();
-            log.log("Server, addClient: send id to client: " + answer.getId() + "\n");
-        }catch(IOException e){
-            log.log("Error reading from client hello-message: " + e + "\n");
-            return;
-        }
-
+        log.log("Server->addClient: call for " + client + "\n");
 
         // Добавление клиента в список.
         synchronized (clients){
-            clients.put(userIdCounter.get(), client);
+            clients.put(userIdCounter.getAndIncrement(), client);
+            log.log("Server->addClient: put client <" + client + "> to clients list. Total clients: " + clients.size() + "\n");
         }
 
     }
@@ -84,18 +56,18 @@ public class ChatServerImpl implements ChatServer {
     // При наличии более 2-х клиентов извлекает их из списка и запускает чат между клиентами.
     // Разбор списка запускается каждые 2 секунды.
     private final Thread chatBuilderThead = new Thread(() -> {
-        log.log("Chat builder thread started!\n");
+        log.log("Server->chatBuilderThead: started!\n");
         while(!Thread.currentThread().isInterrupted()){
             try{
                 TimeUnit.SECONDS.sleep(2);
             }catch (InterruptedException e){
-                log.log("Error in chart builder tread (sleet 2 sec): " + e + "\n");
+                log.log("Server->chatBuilderThead: Error in chart builder tread (sleet 2 sec): " + e + "\n");
 
             }
 
             // Проверка на подключение более 2-х клиентов.
             synchronized (clients){
-                log.log("Chat builder thread wait clients. Total clients: " + clients.size());
+                log.log("Server->chatBuilderThead: wait clients, total clients: " + clients.size());
                 if(clients.size() >= 2){
                     Random r = new Random();
                     try{
@@ -109,19 +81,19 @@ public class ChatServerImpl implements ChatServer {
                         Socket client1 = clients.remove(keysList.get(i1));
                         // 2-й клиент.
                         Socket client2 = clients.remove(keysList.get(i2));
-                        log.log("Chat builder thread get clients for chat: " + client1 + " and " + client2 + "\n");
+                        log.log("Server->chatBuilderThead: get clients for chat: <" + client1 + "> and <" + client2 + ">\n");
 
                          // Запуск чата между клиентами.
-                        chats.execute(new UserChat(client1, client2));
+                        chats.execute(new UserChat(client1, keysList.get(i1), client2, keysList.get(i2)));
                     }catch (Exception e){
-                        log.log("Error in chart builder tread (get clients for chat): " + e + "\n");
+                        log.log("Server->chatBuilderThead: error get clients for chat: " + e + "\n");
                     }
 
 
                 }
             }
         }
-        log.log("Chat builder thread stopped!\n");
+        log.log("Server->chatBuilderThead: stopped!\n");
     });
 
 
@@ -131,19 +103,19 @@ public class ChatServerImpl implements ChatServer {
         new Thread(() -> {
             try {
                 serverSocket = new ServerSocket(port);
-                log.log("Server started on port " + port);
+                log.log("Server->start: started on port " + port);
 
                 // Запуск потока для разбора списка клиентов.
                 chatBuilderThead.start();
 
                 while(isRunning){
                     Socket clientSocket = serverSocket.accept();
-                    log.log("Server accepted client: " + clientSocket);
+                    log.log("Server->start: accepted client <" + clientSocket + ">\n");
                     addClient(clientSocket);
                 }
-                log.log("End server work!");
+                log.log("Server->start: end work!");
             }catch (IOException e){
-                log.log("Error creating server socket: " + e);
+                log.log("Server->start: error creating server socket " + e);
             }
         }).start();
     }
