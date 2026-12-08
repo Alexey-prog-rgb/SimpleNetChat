@@ -83,4 +83,21 @@ public class ChatServerTest {
             TimeUnit.SECONDS.sleep(30);
         }catch (Exception e){}
     }
+
+    @Test
+    public void ShutdownServerTest() {
+        // arrange
+        ChatServer server = new ChatServerImpl(8080);
+        server.start();
+
+        // act
+        try {
+            TimeUnit.SECONDS.sleep(5);
+            server.shutdown();
+            TimeUnit.SECONDS.sleep(5);
+        } catch (InterruptedException e) {
+            throw new RuntimeException(e);
+        }
+
+    }
 }

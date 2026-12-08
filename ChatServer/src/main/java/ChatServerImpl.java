@@ -16,7 +16,7 @@ import java.util.concurrent.atomic.AtomicLong;
 public class ChatServerImpl implements ChatServer {
     private int port;
     private ServerSocket serverSocket;
-    private boolean isRunning;
+    private volatile boolean  isRunning;
 
     // Лог сервера
     private static final Logger log = new Logger("ServerLog.txt");
@@ -61,7 +61,7 @@ public class ChatServerImpl implements ChatServer {
             try{
                 TimeUnit.SECONDS.sleep(2);
             }catch (InterruptedException e){
-                log.log("Server->chatBuilderThead: Error in chart builder tread (sleet 2 sec): " + e + "\n");
+                log.log("Server->chatBuilderThead: Error in chart builder tread (sleep 2 sec): " + e + "\n");
 
             }
 
@@ -122,6 +122,7 @@ public class ChatServerImpl implements ChatServer {
 
     // Остановка сервера.
     public void shutdown() {
+        log.log("Server->shutdown: startint shutdown! ");
         // Остановка чатов.
         chats.shutdown();
 
@@ -129,6 +130,7 @@ public class ChatServerImpl implements ChatServer {
         chatBuilderThead.interrupt();
 
         isRunning = false;
+        log.log("Server->shutdown: done! ");
     }
 
 
