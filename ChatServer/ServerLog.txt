@@ -1,0 +1,1003 @@
+Server started on port 8080
+Chat builder thread started!
+
+Server started on port 8080
+Chat builder thread started!
+
+Server started on port 8080
+Chat builder thread started!
+
+Chat builder thread wait clients. Total clients: 0
+
+Chat builder thread wait clients. Total clients: 0
+
+Chat builder thread wait clients. Total clients: 0
+
+Chat builder thread wait clients. Total clients: 0
+
+Chat builder thread wait clients. Total clients: 0
+
+Server started on port 8080
+Chat builder thread started!
+
+Server accepted client: Socket[addr=/127.0.0.1,port=49990,localport=8080]
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Server started on port 8080
+Chat builder thread started!
+
+Server accepted client: Socket[addr=/127.0.0.1,port=50000,localport=8080]
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Server started on port 8080
+Chat builder thread started!
+
+Chat builder thread wait clients. Total clients: 0
+Server accepted client: Socket[addr=/127.0.0.1,port=50013,localport=8080]
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Server started on port 8080
+Chat builder thread started!
+
+Chat builder thread wait clients. Total clients: 0
+Server accepted client: Socket[addr=/127.0.0.1,port=50034,localport=8080]
+Server, add client: Socket[addr=/127.0.0.1,port=50034,localport=8080]
+
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Server started on port 8080
+Chat builder thread started!
+
+Chat builder thread wait clients. Total clients: 0
+Server accepted client: Socket[addr=/127.0.0.1,port=50263,localport=8080]
+Server accepted client: Socket[addr=/127.0.0.1,port=50268,localport=8080]
+Server accepted client: Socket[addr=/127.0.0.1,port=50271,localport=8080]
+Server accepted client: Socket[addr=/127.0.0.1,port=50270,localport=8080]
+Server accepted client: Socket[addr=/127.0.0.1,port=50266,localport=8080]
+Server accepted client: Socket[addr=/127.0.0.1,port=50265,localport=8080]
+Server accepted client: Socket[addr=/127.0.0.1,port=50267,localport=8080]
+Server accepted client: Socket[addr=/127.0.0.1,port=50264,localport=8080]
+Server accepted client: Socket[addr=/127.0.0.1,port=50269,localport=8080]
+Server accepted client: Socket[addr=/127.0.0.1,port=50272,localport=8080]
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Server started on port 8080
+Chat builder thread started!
+
+Chat builder thread wait clients. Total clients: 0
+Server accepted client: Socket[addr=/127.0.0.1,port=50327,localport=8080]
+Server, add client: Socket[addr=/127.0.0.1,port=50327,localport=8080]
+
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Server started on port 8080
+Chat builder thread started!
+
+Chat builder thread wait clients. Total clients: 0
+Server accepted client: Socket[addr=/127.0.0.1,port=50355,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50355,localport=8080]
+
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Server started on port 8080
+Chat builder thread started!
+
+Chat builder thread wait clients. Total clients: 0
+Server accepted client: Socket[addr=/127.0.0.1,port=50380,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50380,localport=8080]
+
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Server started on port 8080
+Chat builder thread started!
+
+Chat builder thread wait clients. Total clients: 0
+Server accepted client: Socket[addr=/127.0.0.1,port=50399,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50399,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test0","message":"","time":"22:42:08.390925900"}
+
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Server started on port 8080
+Chat builder thread started!
+
+Chat builder thread wait clients. Total clients: 0
+Server accepted client: Socket[addr=/127.0.0.1,port=50412,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50412,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test0","message":"","time":"22:43:28.232517"}
+
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Server started on port 8080
+Chat builder thread started!
+
+Chat builder thread wait clients. Total clients: 0
+Server accepted client: Socket[addr=/127.0.0.1,port=50432,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50432,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test0","message":"","time":"22:46:45.419647200"}
+
+Server, addClient read hello-message: {"id":"-1","nickname":"test0","message":"","time":"22:46:45.419647200"}
+
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Server started on port 8080
+Chat builder thread started!
+
+Chat builder thread wait clients. Total clients: 0
+Server accepted client: Socket[addr=/127.0.0.1,port=50451,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50451,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test3","message":"","time":"22:50:41.621096200"}
+
+Server, addClient read hello-message: {"id":"-1","nickname":"test3","message":"","time":"22:50:41.621096200"}
+
+Server accepted client: Socket[addr=/127.0.0.1,port=50453,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50453,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test2","message":"","time":"22:50:41.621096200"}
+
+Server, addClient read hello-message: {"id":"-1","nickname":"test2","message":"","time":"22:50:41.621096200"}
+
+Server accepted client: Socket[addr=/127.0.0.1,port=50452,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50452,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test9","message":"","time":"22:50:41.621096200"}
+
+Server, addClient read hello-message: {"id":"-1","nickname":"test9","message":"","time":"22:50:41.621096200"}
+
+Server accepted client: Socket[addr=/127.0.0.1,port=50457,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50457,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test5","message":"","time":"22:50:41.621096200"}
+
+Server, addClient read hello-message: {"id":"-1","nickname":"test5","message":"","time":"22:50:41.621096200"}
+
+Server accepted client: Socket[addr=/127.0.0.1,port=50454,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50454,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test7","message":"","time":"22:50:41.621096200"}
+
+Server, addClient read hello-message: {"id":"-1","nickname":"test7","message":"","time":"22:50:41.621096200"}
+
+Server accepted client: Socket[addr=/127.0.0.1,port=50450,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50450,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test0","message":"","time":"22:50:41.621096200"}
+
+Server, addClient read hello-message: {"id":"-1","nickname":"test0","message":"","time":"22:50:41.621096200"}
+
+Server accepted client: Socket[addr=/127.0.0.1,port=50456,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50456,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test6","message":"","time":"22:50:41.621096200"}
+
+Server, addClient read hello-message: {"id":"-1","nickname":"test6","message":"","time":"22:50:41.621096200"}
+
+Server accepted client: Socket[addr=/127.0.0.1,port=50455,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50455,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test4","message":"","time":"22:50:41.621096200"}
+
+Server, addClient read hello-message: {"id":"-1","nickname":"test4","message":"","time":"22:50:41.621096200"}
+
+Server accepted client: Socket[addr=/127.0.0.1,port=50448,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50448,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test1","message":"","time":"22:50:41.621096200"}
+
+Server, addClient read hello-message: {"id":"-1","nickname":"test1","message":"","time":"22:50:41.621096200"}
+
+Server accepted client: Socket[addr=/127.0.0.1,port=50449,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50449,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test8","message":"","time":"22:50:41.621096200"}
+
+Server, addClient read hello-message: {"id":"-1","nickname":"test8","message":"","time":"22:50:41.621096200"}
+
+Chat builder thread wait clients. Total clients: 10
+Error in UserChat, in/out streams for clients(0, 1): java.net.SocketException: Socket is closed
+Error in UserChat, sending id to client(0): java.lang.NullPointerException: Cannot invoke "java.io.OutputStreamWriter.write(String)" because "out1" is null
+
+Error in UserChat, sending id to client(1): java.lang.NullPointerException: Cannot invoke "java.io.OutputStreamWriter.write(String)" because "out2" is null
+
+Chat builder thread wait clients. Total clients: 8
+Error in UserChat, in/out streams for clients(2, 3): java.net.SocketException: Socket is closed
+Error in UserChat, sending id to client(2): java.lang.NullPointerException: Cannot invoke "java.io.OutputStreamWriter.write(String)" because "out1" is null
+
+Error in UserChat, sending id to client(3): java.lang.NullPointerException: Cannot invoke "java.io.OutputStreamWriter.write(String)" because "out2" is null
+
+Chat builder thread wait clients. Total clients: 6
+Error in UserChat, in/out streams for clients(4, 5): java.net.SocketException: Socket is closed
+Error in UserChat, sending id to client(4): java.lang.NullPointerException: Cannot invoke "java.io.OutputStreamWriter.write(String)" because "out1" is null
+
+Error in UserChat, sending id to client(5): java.lang.NullPointerException: Cannot invoke "java.io.OutputStreamWriter.write(String)" because "out2" is null
+
+Chat builder thread wait clients. Total clients: 4
+Error in UserChat, in/out streams for clients(6, 7): java.net.SocketException: Socket is closed
+Error in UserChat, sending id to client(6): java.lang.NullPointerException: Cannot invoke "java.io.OutputStreamWriter.write(String)" because "out1" is null
+
+Error in UserChat, sending id to client(7): java.lang.NullPointerException: Cannot invoke "java.io.OutputStreamWriter.write(String)" because "out2" is null
+
+Chat builder thread wait clients. Total clients: 2
+Error in chart builder tread (get clients for chat): java.lang.IllegalArgumentException: bound must be positive
+
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Server started on port 8080
+Chat builder thread started!
+
+Chat builder thread wait clients. Total clients: 0
+Server accepted client: Socket[addr=/127.0.0.1,port=50468,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50468,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test1","message":"","time":"22:51:21.167049700"}
+
+Server, addClient read hello-message: {"id":"-1","nickname":"test1","message":"","time":"22:51:21.167049700"}
+
+Server accepted client: Socket[addr=/127.0.0.1,port=50469,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50469,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test0","message":"","time":"22:51:21.167049700"}
+
+Server, addClient read hello-message: {"id":"-1","nickname":"test0","message":"","time":"22:51:21.167049700"}
+
+Chat builder thread wait clients. Total clients: 2
+Error in chart builder tread (get clients for chat): java.lang.IllegalArgumentException: bound must be positive
+
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Server started on port 8080
+Chat builder thread started!
+
+Chat builder thread wait clients. Total clients: 0
+Server accepted client: Socket[addr=/127.0.0.1,port=50479,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50479,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test0","message":"","time":"22:53:03.189224500"}
+
+Server, addClient read hello-message: {"id":"-1","nickname":"test0","message":"","time":"22:53:03.189224500"}
+
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Server started on port 8080
+Chat builder thread started!
+
+Chat builder thread wait clients. Total clients: 0
+Server accepted client: Socket[addr=/127.0.0.1,port=50490,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50490,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test0","message":"","time":"22:54:37.592973500"}
+
+Server, addClient read hello-message: {"id":"-1","nickname":"test0","message":"","time":"22:54:37.592973500"}
+
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Server started on port 8080
+Chat builder thread started!
+
+Chat builder thread wait clients. Total clients: 0
+Server accepted client: Socket[addr=/127.0.0.1,port=50500,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50500,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test0","message":"","time":"22:55:42.975370"}
+
+Server, addClient read hello-message: {"id":"-1","nickname":"test0","message":"","time":"22:55:42.975370"}
+
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Server started on port 8080
+Chat builder thread started!
+
+Chat builder thread wait clients. Total clients: 0
+Server accepted client: Socket[addr=/127.0.0.1,port=50519,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50519,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test0","message":"","time":"22:57:44.973878900"}
+
+Server, addClient read hello-message: {"id":"-1","nickname":"test0","message":"","time":"22:57:44.973878900"}
+
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Server started on port 8080
+Chat builder thread started!
+
+Chat builder thread wait clients. Total clients: 0
+Server accepted client: Socket[addr=/127.0.0.1,port=50525,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50525,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test0","message":"","time":"22:58:31.585823700"}
+
+Server, addClient read hello-message: {"id":"-1","nickname":"test0","message":"","time":"22:58:31.585823700"}
+
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Server started on port 8080
+Chat builder thread started!
+
+Chat builder thread wait clients. Total clients: 0
+Server accepted client: Socket[addr=/127.0.0.1,port=50546,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50546,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test0","message":"","time":"23:00:35.178033200"}
+
+Server, addClient read hello-message: {"id":"-1","nickname":"test0","message":"","time":"23:00:35.178033200"}
+
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Server started on port 8080
+Chat builder thread started!
+
+Chat builder thread wait clients. Total clients: 0
+Server accepted client: Socket[addr=/127.0.0.1,port=50556,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50556,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test0","message":"","time":"23:01:41.597125900"}
+
+Server, addClient read hello-message: {"id":"-1","nickname":"test0","message":"","time":"23:01:41.597125900"}
+
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Server started on port 8080
+Chat builder thread started!
+
+Chat builder thread wait clients. Total clients: 0
+Server accepted client: Socket[addr=/127.0.0.1,port=50575,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50575,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test0","message":"","time":"23:03:13.767024"}
+
+Server, addClient read hello-message: {"id":"-1","nickname":"test0","message":"","time":"23:03:13.767024"}
+
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Server started on port 8080
+Chat builder thread started!
+
+Chat builder thread wait clients. Total clients: 0
+Server accepted client: Socket[addr=/127.0.0.1,port=50663,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50663,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test0","message":"","time":"23:15:00.559129500"}
+
+Server, addClient read hello-message: {"id":"-1","nickname":"test0","message":"","time":"23:15:00.559129500"}
+
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Server started on port 8080
+Chat builder thread started!
+
+Chat builder thread wait clients. Total clients: 0
+Server accepted client: Socket[addr=/127.0.0.1,port=50067,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50067,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test0","message":"","time":"20:27:00.893179300"}
+
+Server, addClient: this messae is hello-message
+
+Server, addClient: send id to client: 0
+
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Server started on port 8080
+Chat builder thread started!
+
+Chat builder thread wait clients. Total clients: 0
+Server accepted client: Socket[addr=/127.0.0.1,port=50075,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50075,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test1","message":"","time":"20:28:04.497201600"}
+
+Server, addClient: this messae is hello-message
+
+Server, addClient: send id to client: 0
+
+Server accepted client: Socket[addr=/127.0.0.1,port=50074,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50074,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test0","message":"","time":"20:28:04.497201600"}
+
+Server, addClient: this messae is hello-message
+
+Server, addClient: send id to client: 1
+
+Chat builder thread wait clients. Total clients: 2
+Error in chart builder tread (get clients for chat): java.lang.ClassCastException: class [Ljava.lang.Object; cannot be cast to class [Ljava.lang.Long; ([Ljava.lang.Object; and [Ljava.lang.Long; are in module java.base of loader 'bootstrap')
+
+Chat builder thread wait clients. Total clients: 2
+Error in chart builder tread (get clients for chat): java.lang.ClassCastException: class [Ljava.lang.Object; cannot be cast to class [Ljava.lang.Long; ([Ljava.lang.Object; and [Ljava.lang.Long; are in module java.base of loader 'bootstrap')
+
+Chat builder thread wait clients. Total clients: 2
+Error in chart builder tread (get clients for chat): java.lang.ClassCastException: class [Ljava.lang.Object; cannot be cast to class [Ljava.lang.Long; ([Ljava.lang.Object; and [Ljava.lang.Long; are in module java.base of loader 'bootstrap')
+
+Chat builder thread wait clients. Total clients: 2
+Error in chart builder tread (get clients for chat): java.lang.ClassCastException: class [Ljava.lang.Object; cannot be cast to class [Ljava.lang.Long; ([Ljava.lang.Object; and [Ljava.lang.Long; are in module java.base of loader 'bootstrap')
+
+Chat builder thread wait clients. Total clients: 2
+Error in chart builder tread (get clients for chat): java.lang.ClassCastException: class [Ljava.lang.Object; cannot be cast to class [Ljava.lang.Long; ([Ljava.lang.Object; and [Ljava.lang.Long; are in module java.base of loader 'bootstrap')
+
+Chat builder thread wait clients. Total clients: 2
+Error in chart builder tread (get clients for chat): java.lang.ClassCastException: class [Ljava.lang.Object; cannot be cast to class [Ljava.lang.Long; ([Ljava.lang.Object; and [Ljava.lang.Long; are in module java.base of loader 'bootstrap')
+
+Chat builder thread wait clients. Total clients: 2
+Error in chart builder tread (get clients for chat): java.lang.ClassCastException: class [Ljava.lang.Object; cannot be cast to class [Ljava.lang.Long; ([Ljava.lang.Object; and [Ljava.lang.Long; are in module java.base of loader 'bootstrap')
+
+Chat builder thread wait clients. Total clients: 2
+Error in chart builder tread (get clients for chat): java.lang.ClassCastException: class [Ljava.lang.Object; cannot be cast to class [Ljava.lang.Long; ([Ljava.lang.Object; and [Ljava.lang.Long; are in module java.base of loader 'bootstrap')
+
+Chat builder thread wait clients. Total clients: 2
+Error in chart builder tread (get clients for chat): java.lang.ClassCastException: class [Ljava.lang.Object; cannot be cast to class [Ljava.lang.Long; ([Ljava.lang.Object; and [Ljava.lang.Long; are in module java.base of loader 'bootstrap')
+
+Chat builder thread wait clients. Total clients: 2
+Error in chart builder tread (get clients for chat): java.lang.ClassCastException: class [Ljava.lang.Object; cannot be cast to class [Ljava.lang.Long; ([Ljava.lang.Object; and [Ljava.lang.Long; are in module java.base of loader 'bootstrap')
+
+Chat builder thread wait clients. Total clients: 2
+Error in chart builder tread (get clients for chat): java.lang.ClassCastException: class [Ljava.lang.Object; cannot be cast to class [Ljava.lang.Long; ([Ljava.lang.Object; and [Ljava.lang.Long; are in module java.base of loader 'bootstrap')
+
+Chat builder thread wait clients. Total clients: 2
+Error in chart builder tread (get clients for chat): java.lang.ClassCastException: class [Ljava.lang.Object; cannot be cast to class [Ljava.lang.Long; ([Ljava.lang.Object; and [Ljava.lang.Long; are in module java.base of loader 'bootstrap')
+
+Chat builder thread wait clients. Total clients: 2
+Error in chart builder tread (get clients for chat): java.lang.ClassCastException: class [Ljava.lang.Object; cannot be cast to class [Ljava.lang.Long; ([Ljava.lang.Object; and [Ljava.lang.Long; are in module java.base of loader 'bootstrap')
+
+Chat builder thread wait clients. Total clients: 2
+Error in chart builder tread (get clients for chat): java.lang.ClassCastException: class [Ljava.lang.Object; cannot be cast to class [Ljava.lang.Long; ([Ljava.lang.Object; and [Ljava.lang.Long; are in module java.base of loader 'bootstrap')
+
+Chat builder thread wait clients. Total clients: 2
+Error in chart builder tread (get clients for chat): java.lang.ClassCastException: class [Ljava.lang.Object; cannot be cast to class [Ljava.lang.Long; ([Ljava.lang.Object; and [Ljava.lang.Long; are in module java.base of loader 'bootstrap')
+
+Server started on port 8080
+Chat builder thread started!
+
+Chat builder thread wait clients. Total clients: 0
+Server accepted client: Socket[addr=/127.0.0.1,port=50115,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50115,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test0","message":"","time":"20:32:31.145486900"}
+
+Server, addClient: this messae is hello-message
+
+Server, addClient: send id to client: 0
+
+Server accepted client: Socket[addr=/127.0.0.1,port=50114,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50114,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test1","message":"","time":"20:32:31.145486900"}
+
+Server, addClient: this messae is hello-message
+
+Server, addClient: send id to client: 1
+
+Chat builder thread wait clients. Total clients: 2
+Error in chart builder tread (get clients for chat): java.lang.IllegalArgumentException: bound must be positive
+
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Server started on port 8080
+Chat builder thread started!
+
+Chat builder thread wait clients. Total clients: 0
+Server accepted client: Socket[addr=/127.0.0.1,port=50126,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50126,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test0","message":"","time":"20:33:49.893117400"}
+
+Server, addClient: this messae is hello-message
+
+Server, addClient: send id to client: 0
+
+Server accepted client: Socket[addr=/127.0.0.1,port=50127,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50127,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test1","message":"","time":"20:33:49.893117400"}
+
+Server, addClient: this messae is hello-message
+
+Server, addClient: send id to client: 1
+
+Chat builder thread wait clients. Total clients: 2
+Error in chart builder tread (get clients for chat): java.lang.IllegalArgumentException: bound must be positive
+
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Server started on port 8080
+Chat builder thread started!
+
+Chat builder thread wait clients. Total clients: 0
+Server accepted client: Socket[addr=/127.0.0.1,port=50157,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50157,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test1","message":"","time":"20:37:25.991364300"}
+
+Server, addClient: this messae is hello-message
+
+Server, addClient: send id to client: 0
+
+Server accepted client: Socket[addr=/127.0.0.1,port=50158,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50158,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test0","message":"","time":"20:37:25.991364300"}
+
+Server, addClient: this messae is hello-message
+
+Server, addClient: send id to client: 1
+
+Chat builder thread wait clients. Total clients: 2
+Server started on port 8080
+Chat builder thread started!
+
+Chat builder thread wait clients. Total clients: 0
+Server accepted client: Socket[addr=/127.0.0.1,port=50167,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50167,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test0","message":"","time":"20:38:58.303946100"}
+
+Server, addClient: this messae is hello-message
+
+Server, addClient: send id to client: 0
+
+Server accepted client: Socket[addr=/127.0.0.1,port=50166,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50166,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test1","message":"","time":"20:38:58.303946100"}
+
+Server, addClient: this messae is hello-message
+
+Server, addClient: send id to client: 1
+
+Chat builder thread wait clients. Total clients: 2
+Server started on port 8080
+Chat builder thread started!
+
+Chat builder thread wait clients. Total clients: 0
+Server accepted client: Socket[addr=/127.0.0.1,port=50225,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50225,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test0","message":"","time":"20:42:57.838339800"}
+
+Server, addClient: this messae is hello-message
+
+Server, addClient: send id to client: 0
+
+Server accepted client: Socket[addr=/127.0.0.1,port=50224,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50224,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test1","message":"","time":"20:42:57.838339800"}
+
+Server, addClient: this messae is hello-message
+
+Server, addClient: send id to client: 1
+
+Chat builder thread wait clients. Total clients: 2
+Chat builder thread get clients for chat: Socket[addr=/127.0.0.1,port=50225,localport=8080] and null
+
+Error in UserChat, in/out streams for clients: java.net.SocketException: Socket is closed
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Chat builder thread wait clients. Total clients: 1
+Server started on port 8080
+Chat builder thread started!
+
+Chat builder thread wait clients. Total clients: 0
+Server accepted client: Socket[addr=/127.0.0.1,port=50250,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50250,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test1","message":"","time":"20:45:48.484098500"}
+
+Server, addClient: this messae is hello-message
+
+Server, addClient: send id to client: 0
+
+Server accepted client: Socket[addr=/127.0.0.1,port=50251,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50251,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test0","message":"","time":"20:45:48.484098500"}
+
+Server, addClient: this messae is hello-message
+
+Server, addClient: send id to client: 1
+
+Chat builder thread wait clients. Total clients: 2
+Chat builder thread get clients for chat: Socket[addr=/127.0.0.1,port=50250,localport=8080] and Socket[addr=/127.0.0.1,port=50251,localport=8080]
+
+Error in UserChat, in/out streams for clients: java.net.SocketException: Socket is closed
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Server started on port 8080
+Chat builder thread started!
+
+Chat builder thread wait clients. Total clients: 0
+Server accepted client: Socket[addr=/127.0.0.1,port=50268,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50268,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test1","message":"","time":"20:49:41.850907300"}
+
+Server, addClient: this messae is hello-message
+
+Server, addClient: send id to client: 0
+
+Server accepted client: Socket[addr=/127.0.0.1,port=50269,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50269,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test0","message":"","time":"20:49:41.850907300"}
+
+Server, addClient: this messae is hello-message
+
+Server, addClient: send id to client: 1
+
+Chat builder thread wait clients. Total clients: 2
+Chat builder thread get clients for chat: Socket[addr=/127.0.0.1,port=50269,localport=8080] and Socket[addr=/127.0.0.1,port=50268,localport=8080]
+
+UserChat started: Socket[addr=/127.0.0.1,port=50269,localport=8080] Socket[addr=/127.0.0.1,port=50268,localport=8080]
+Error in UserChat, in/out streams for clients: java.net.SocketException: Socket is closed
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Server started on port 8080
+Chat builder thread started!
+
+Chat builder thread wait clients. Total clients: 0
+Server accepted client: Socket[addr=/127.0.0.1,port=50286,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50286,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test1","message":"","time":"20:50:45.901265100"}
+
+Server, addClient: this messae is hello-message
+
+Server, addClient: send id to client: 0
+
+Server accepted client: Socket[addr=/127.0.0.1,port=50287,localport=8080]
+Server, addClient call for Socket[addr=/127.0.0.1,port=50287,localport=8080]
+
+Server, addClient read message: {"id":"-1","nickname":"test0","message":"","time":"20:50:45.901265100"}
+
+Server, addClient: this messae is hello-message
+
+Server, addClient: send id to client: 1
+
+Chat builder thread wait clients. Total clients: 2
+Chat builder thread get clients for chat: Socket[addr=/127.0.0.1,port=50287,localport=8080] and Socket[addr=/127.0.0.1,port=50286,localport=8080]
+
+UserChat started: Socket[addr=/127.0.0.1,port=50287,localport=8080] Socket[addr=/127.0.0.1,port=50286,localport=8080]
+UserChat test sockets: true true
+Error in UserChat, in/out streams for clients: java.net.SocketException: Socket is closed
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
+Chat builder thread wait clients. Total clients: 0
