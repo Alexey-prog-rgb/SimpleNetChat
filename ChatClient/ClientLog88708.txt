@@ -1,0 +1,10 @@
+Client->start: client started
+Client->start: client started
+Client->start: connected to server
+Client->start: connected to server
+Client->start: send hello message<{"id":"-1","nickname":"retest","message":"","time":"22:25:20.627030900"}>
+Client->start: send hello message<{"id":"-1","nickname":"test","message":"","time":"22:25:20.627030900"}>
+Client->start: before read id message
+Client->start: before read id message
+Client->start: get id message<1>
+Client->start: get id message<0>

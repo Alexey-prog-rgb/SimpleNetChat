@@ -65,6 +65,7 @@ public class UserChat implements Runnable{
 
         ChatMessage chatMsg1 = mapper.readValue(msg1, ChatMessage.class);
         ChatMessage chatMsg2 = mapper.readValue(msg2, ChatMessage.class);
+        log.log("UserChat->run: get hello messages: " + chatMsg1 + " " + chatMsg2);
         if(chatMsg1.getId() != -1 && chatMsg2.getId() != -1){
             log.log("UserChat->run: error in hello messages, wrong format (id != -1) \n");
             log.log("UserChat->run: interrapted");
@@ -96,6 +97,7 @@ public class UserChat implements Runnable{
             }
             return;
         }
+        log.log("UserChat->run: ids sent");
 
         // запуск потоков для пересылки сообщений
         InputCallable in12 = new InputCallable(in1, out2);

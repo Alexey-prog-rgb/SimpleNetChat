@@ -9,8 +9,8 @@ import java.time.LocalTime;
 import java.util.concurrent.TimeUnit;
 
 // Тест сервера - класс для запуска 10 тестовых клиентов
-class TestClientBuilser{
-    public TestClientBuilser() {
+class TestClientBuilder {
+    public TestClientBuilder() {
         for(int i = 0; i < 2; i++){
             String nick = "test" + i;
             new Thread(() -> {
@@ -76,7 +76,7 @@ public class ChatServerTest {
         try {
             TimeUnit.SECONDS.sleep(3);
         }catch (Exception e){}
-        new TestClientBuilser();
+        new TestClientBuilder();
 
         // Ожидание завершения работы
         try {
