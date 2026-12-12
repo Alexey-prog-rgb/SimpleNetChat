@@ -20,6 +20,7 @@
         <module>ChatServer</module>
         <module>logger</module>
         <module>Message</module>
+        <module>FullServerClientTest</module>
     </modules>
 
     <dependencies>

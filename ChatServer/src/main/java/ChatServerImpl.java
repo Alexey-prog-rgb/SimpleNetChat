@@ -1,137 +1,147 @@
 import tools.jackson.databind.ObjectMapper;
 
-import java.io.IOException;
+import java.io.*;
 import java.net.ServerSocket;
 import java.net.Socket;
 import java.util.*;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
-import java.util.concurrent.TimeUnit;
+import java.util.concurrent.Future;
 import java.util.concurrent.atomic.AtomicLong;
 
 public class ChatServerImpl implements ChatServer {
+    // Настройки сервера.
+    public final static String SERVER_INIT = "server.properties";
+    public final static String PORT_ID = "SERVER_PORT";
+    private static final Properties props = new Properties();
+
+    // Параметры сервера
     private int port;
     private ServerSocket serverSocket;
-    private volatile boolean  isRunning;
+    private Thread serverThread;
 
     // Лог сервера
-    private static final Logger log = new Logger("ServerLog.txt");
+    // Отладочные сообщения
+    private static final Logger dbgLog = new Logger("ServerLog.txt", false);
+    public static Logger getDbgLog(){ return dbgLog; }
 
-    // Передача лога для логирования чатов - начало и конец чата для пользователей с их id.
-    public static Logger getLog(){ return log; }
+    // Логирование чатов
+    private static final Logger msgLog = new Logger("ServerMessageLog.txt", false);
+    public static Logger getMsgLog(){ return msgLog; }
+
 
     // ObjectMapper для парсинга сообщений от клиента.
     private static final ObjectMapper mapper = new ObjectMapper();
     public static ObjectMapper getMapper(){ return mapper; }
 
-    // Список клиентов для организации чатов сервером. Обрабатывается своим потоком.
-    private final Map<Long, Socket> clients = Collections.synchronizedMap(new HashMap<>());
+    // Параметры чата
+    private final Map<Long, OutputStreamWriter> chatsOut = Collections.synchronizedMap(new HashMap<>());
+    private final Map<Long, Future<String>> chatIn = Collections.synchronizedMap(new HashMap<>());
 
     // Счетчик id для клиентов.
     private static final AtomicLong userIdCounter = new AtomicLong(0);
+
+    // Обработка ввода клиентов
+    private final ExecutorService inputHandler = Executors.newCachedThreadPool();
+
+    // Обработчик чатов
+    private final Thread chatUpdaterThread = new Thread(()->{
+        for(Map.Entry<Long, Future<String>> entry : chatIn.entrySet()){
+            if(entry.getValue().isDone()){
+                Long id = entry.getKey();
+                try {
+                    chatsOut.remove(id);
+                    var out = chatsOut.remove(id);
+                    out.close();
+                } catch (Exception e) {
+                    throw new RuntimeException(e);
+                }
+            }
+        }
+    });
+
+    public ChatServerImpl(){
+        try{
+            props.load(new FileInputStream(SERVER_INIT));
+            port = Integer.parseInt(props.getProperty(PORT_ID));
+        }catch (IOException e){
+            dbgLog.log("Server->ChatServerImpl: error load properties: " + e + " (use default port 8080)");
+            port = 8080;
+
+        }finally {
+            dbgLog.log("Server->ChatServerImpl: server port = " + port + "\n");
+        }
+    }
 
     // Добавление нового клиента в список. Перед добавлением проверяет, приветственное сообщение от клиента.
     private synchronized void addClient(Socket client) {
         if(client == null){
             return;
         }
-        log.log("Server->addClient: call for " + client + "\n");
+        dbgLog.log("Server->addClient: call for " + client);
 
-        // Добавление клиента в список.
-        synchronized (clients){
-            clients.put(userIdCounter.getAndIncrement(), client);
-            log.log("Server->addClient: put client <" + client + "> to clients list. Total clients: " + clients.size() + "\n");
+        // id
+        Long id = userIdCounter.getAndIncrement();
+        BufferedReader in = null;
+        OutputStreamWriter out = null;
+        try{
+            in = new BufferedReader(new InputStreamReader(client.getInputStream()));
+            out = new OutputStreamWriter(client.getOutputStream());
+        }catch (IOException e){
+            dbgLog.log("Server->addClient: error creating input/output stream for client " + client + ": " + e);
+            return;
         }
+        dbgLog.log("Server->addClient: get input/output stream for client " + client);
 
+        // потоки для рассылки сообщений клиентам
+        chatsOut.put(id, out);
+
+        // обработчик сообщений от клиентов
+        Future<String> f = inputHandler.submit(new InputCallable(in, id, chatsOut));
+        chatIn.put(id, f);
+        dbgLog.log("Server->addClient: client added to chat " + client);
     }
-
-    // Чаты клиентов.
-    private final ExecutorService chats = Executors.newCachedThreadPool();
-
-    // Поток разбирает список клиентов 'clients'.
-    // При наличии более 2-х клиентов извлекает их из списка и запускает чат между клиентами.
-    // Разбор списка запускается каждые 2 секунды.
-    private final Thread chatBuilderThead = new Thread(() -> {
-        log.log("Server->chatBuilderThead: started!\n");
-        while(!Thread.currentThread().isInterrupted()){
-            try{
-                TimeUnit.SECONDS.sleep(2);
-            }catch (InterruptedException e){
-                log.log("Server->chatBuilderThead: Error in chart builder tread (sleep 2 sec): " + e + "\n");
-
-            }
-
-            // Проверка на подключение более 2-х клиентов.
-            synchronized (clients){
-                log.log("Server->chatBuilderThead: wait clients, total clients: " + clients.size());
-                if(clients.size() >= 2){
-                    Random r = new Random();
-                    try{
-                        // 1-й клиент.
-                        List<Long> keysList = clients.keySet().stream().toList();
-                        int i1 = r.nextInt(keysList.size());
-                        int i2 = r.nextInt(keysList.size());
-                            while(i1 == i2){
-                                i2 = r.nextInt(keysList.size());
-                            }
-                        Socket client1 = clients.remove(keysList.get(i1));
-                        // 2-й клиент.
-                        Socket client2 = clients.remove(keysList.get(i2));
-                        log.log("Server->chatBuilderThead: get clients for chat: <" + client1 + "> and <" + client2 + ">\n");
-
-                         // Запуск чата между клиентами.
-                        chats.execute(new UserChat(client1, keysList.get(i1), client2, keysList.get(i2)));
-                    }catch (Exception e){
-                        log.log("Server->chatBuilderThead: error get clients for chat: " + e + "\n");
-                    }
-
-
-                }
-            }
-        }
-        log.log("Server->chatBuilderThead: stopped!\n");
-    });
-
 
     // Запуск сервера.
     public void start() {
-        isRunning = true;
-        new Thread(() -> {
+        serverThread = new Thread(() -> {
             try {
                 serverSocket = new ServerSocket(port);
-                log.log("Server->start: started on port " + port);
+                dbgLog.log("Server->start: started on port " + port);
 
-                // Запуск потока для разбора списка клиентов.
-                chatBuilderThead.start();
+                // Запуск потока для обновления чата
+                chatUpdaterThread.start();
+                dbgLog.log("Server->start: chatUpdaterThread started!");
 
-                while(isRunning){
+                while(!serverThread.isInterrupted()){
                     Socket clientSocket = serverSocket.accept();
-                    log.log("Server->start: accepted client <" + clientSocket + ">\n");
+                    dbgLog.log("Server->start: accepted client " + clientSocket);
                     addClient(clientSocket);
                 }
-                log.log("Server->start: end work!");
+                dbgLog.log("Server->start: end work!");
             }catch (IOException e){
-                log.log("Server->start: error creating server socket " + e);
+                dbgLog.log("Server->start: error creating server socket " + e);
             }
-        }).start();
+        });
+        serverThread.start();
     }
 
     // Остановка сервера.
     public void shutdown() {
-        log.log("Server->shutdown: startint shutdown! ");
+        dbgLog.log("Server->shutdown: startint shutdown! ");
+
         // Остановка чатов.
-        chats.shutdown();
+        inputHandler.shutdown();
 
         // Остановка потока разбора списка клиентов.
-        chatBuilderThead.interrupt();
+        chatUpdaterThread.interrupt();
 
-        isRunning = false;
-        log.log("Server->shutdown: done! ");
+        // Остановка сервера.
+        serverThread.interrupt();
+        dbgLog.log("Server->shutdown: done! ");
     }
 
 
 
-    public ChatServerImpl(int port){
-        this.port = port;
-    }
+
 }

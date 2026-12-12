@@ -1,94 +1,97 @@
 import org.junit.jupiter.api.Test;
 import tools.jackson.databind.ObjectMapper;
 
-import java.io.BufferedReader;
-import java.io.InputStreamReader;
-import java.io.OutputStreamWriter;
+import java.io.*;
 import java.net.Socket;
+import java.sql.Date;
 import java.time.LocalTime;
+import java.time.format.DateTimeFormatter;
 import java.util.concurrent.TimeUnit;
 
-// Тест сервера - класс для запуска 10 тестовых клиентов
-class TestClientBuilder {
-    public TestClientBuilder() {
-        for(int i = 0; i < 2; i++){
-            String nick = "test" + i;
-            new Thread(() -> {
-                System.out.println("Run test client: " + nick);
-                try(Socket clientSocket = new Socket("localhost", 8080)){
-                    try(BufferedReader reader = new BufferedReader(new InputStreamReader(clientSocket.getInputStream()));
-                        OutputStreamWriter writer = new OutputStreamWriter(clientSocket.getOutputStream())
-                    ){
-                        System.out.println("\t<" + nick + "> get input/output stream");
-                        // Приветствие
-                        ChatMessage msg = new ChatMessage(-1, nick, "", LocalTime.now().toString());
-                        System.out.println("\t<" + nick + "> build hello-message: " + msg.toJson());
-                        writer.write(msg.toJson() + "\n");
-                        writer.flush();
-                        System.out.println("\t\t<" + nick + "> send hello-message to server ");
 
-                        // Получение id
-                        String idMessaage = reader.readLine();
-                        if(idMessaage == null){
-                            idMessaage = "{\"id\":\"-1\",\"nickname\":\"\",\"message\":\"\",\"time\":\"\"}";
-                        }
-                        System.out.println("\t\t<" + nick + "> get id-message from server: " + idMessaage);
-                        ObjectMapper mapper = new ObjectMapper();
-                        System.out.println("\t\t<" + nick + "> get mapper");
-                        ChatMessage x = mapper.readValue(idMessaage, ChatMessage.class);
-                        long id = -100;
-                        if(x != null){
-                            id = x.getId();
-                        }
-                        System.out.printf("Test client(%s) get id = <%d> from server\n", nick, id);
+class ChatClientBuilder{
+    private void build() {
+        // лог
+        Logger logger = new Logger("TestLog.txt", false);
 
-                        // Какие-то сообщения
+        String nick = "test client0";
 
-                        // Пауза на 10 секунд
-                        TimeUnit.SECONDS.sleep(10);
+        // поток ввода
+        String input = "test client" + 0 + "(" + LocalTime.now().format(DateTimeFormatter.ofPattern("HH:mm:ss")) + ") > first message \n" +
+                "test client" + 0 + "(" + LocalTime.now().format(DateTimeFormatter.ofPattern("HH:mm:ss")) + ") > second message \n" +
+                "test client" + 0 + "(" + LocalTime.now().format(DateTimeFormatter.ofPattern("HH:mm:ss")) + ") > /exit \n";
 
-                        // Завершение чата
-                        msg = new ChatMessage(id, nick, "end", "");
-                        writer.write(msg.toJson() + "\n");
-                        writer.flush();
-                        System.out.println("\t\t<" + nick + "> send end-message to server : " + msg.toJson());
-                    }catch (Exception e){
-                        System.out.println("Error start test client - get input/output stream!");
-                    }
-
-                } catch (Exception e) {
-                    System.out.println("Error start test client - create socket!");
+        // Подключение к серверу
+        try {
+            Socket clientSocket = new Socket("localhost", 8080);
+            try (BufferedReader reader = new BufferedReader(new InputStreamReader(clientSocket.getInputStream()));
+                 PrintWriter writer = new PrintWriter(clientSocket.getOutputStream());
+                 BufferedReader byteInputStream = new BufferedReader(new InputStreamReader(new ByteArrayInputStream(input.getBytes())));
+            ) {
+                // отправка сообщений
+                String line = "";
+                while ((line = byteInputStream.readLine()) != null) {
+                    writer.println(new ChatMessage(nick, line, "").toJson());
+                    writer.flush();
+                    logger.log(line);
                 }
-            }).start();
+
+                // получение сообщений
+                new Thread(() -> {
+                    ObjectMapper mapper = new ObjectMapper();
+                    while (true) {
+                        try {
+                            String message = reader.readLine();
+                            logger.log(message);
+                            if (message.contains("/exit")) {
+                                break;
+                            }
+                        } catch (Exception e) {
+                            break;
+                        }
+                    }
+                }).start();
+            } catch (Exception e) {
+            }
+        } catch (Exception e) {
+            throw new RuntimeException(e);
+        } finally {
         }
     }
+    public ChatClientBuilder() {
+        this.build();
+    }
 }
-;
+
+
 
 public class ChatServerTest {
     @Test
     public void StartServerTest() {
-        // arrange
-        ChatServer server = new ChatServerImpl(8080);
+        // запуск сервера
+        ChatServer server = new ChatServerImpl();
         server.start();
-        // act
-        // Запуск тестовых клиентов
-        try {
-            TimeUnit.SECONDS.sleep(3);
-        }catch (Exception e){}
-        new TestClientBuilder();
 
-        // Ожидание завершения работы
+        // запуск клиентов
+
+        // act
         try {
-            TimeUnit.SECONDS.sleep(30);
-        }catch (Exception e){}
+            TimeUnit.SECONDS.sleep(5);
+        } catch (InterruptedException e) {
+            throw new RuntimeException(e);
+        } finally {
+            server.shutdown();
+        }
     }
 
     @Test
     public void ShutdownServerTest() {
-        // arrange
-        ChatServer server = new ChatServerImpl(8080);
+        // Запуск сервера
+        ChatServer server = new ChatServerImpl();
         server.start();
+
+        // Запуск тестовых клиентов
+        ChatClientBuilder clientBuilder = new ChatClientBuilder();
 
         // act
         try {

@@ -3,6 +3,7 @@ import tools.jackson.databind.ObjectMapper;
 import java.io.BufferedReader;
 import java.io.IOException;
 import java.io.OutputStreamWriter;
+import java.util.Map;
 import java.util.concurrent.Callable;
 
 
@@ -10,39 +11,59 @@ import java.util.concurrent.Callable;
 // Поток получает поток ввода от пользователя № 1 и передаёт данные пользователю № 1
 // Object monitor служит для синхронизации потоков
 public class InputCallable implements Callable<String> {
-    private BufferedReader in;
-    private OutputStreamWriter out;
+    private final BufferedReader in;
+    private final Long id;
+    private final Map<Long, OutputStreamWriter> outs;
 
-    public InputCallable(BufferedReader in, OutputStreamWriter out) {
+    public InputCallable(BufferedReader in, Long id, Map<Long, OutputStreamWriter> outs) {
         this.in = in;
-        this.out = out;
+        this.id = id;
+        this.outs = outs;
     }
 
     @Override
     public String call() {
-        if(in == null || out == null){
+        if(in == null){
             return "";
         }
 
-        Logger log = ChatServerImpl.getLog();
+        Logger dbgLog = ChatServerImpl.getDbgLog();
+        Logger msgLog = ChatServerImpl.getMsgLog();
         ObjectMapper mapper = ChatServerImpl.getMapper();
 
         while (true) {
                 try{
-                    // получаем сообщение от пользователя № 1
+                    // получаем сообщение от пользователя
                     String msg = in.readLine();
                     ChatMessage chatMessage = mapper.readValue(msg, ChatMessage.class);
-                    log.log("InputCallable->call: get message from user with id = " + chatMessage.getId() + "\n");
+                    dbgLog.log("InputCallable->call: get message from user with id = " + id + ":  " + chatMessage.getMessage());
 
                     // завершение чата
-                    if(chatMessage.getMessage().equals("end")){
+                    if(chatMessage.getMessage().contains("/exit")){
+                        msgLog.log(chatMessage.getMessage());
+                        dbgLog.log("InputCallable->call: user with id = " + id + " has disconnected by exit-message = " + chatMessage.getMessage());
                         break;
                     }
 
-                    // передаём сообщение пользователю № 2
-                    out.write(msg + "\n");
+                    // рассылка сообщения всем пользователям, кроме отправителя
+                    synchronized (outs){
+                        outs.entrySet()
+                                .stream()
+                                .filter(entry -> entry.getKey() != id)
+                                .forEach(entry -> {
+                                    var out = entry.getValue();
+                                    try {
+                                        out.write(chatMessage.toJson() + "\n");
+                                        out.flush();
+                                    } catch (IOException e) {
+                                        dbgLog.log("InputCallable->call: error while sending message from user: " + e + "\n");
+                                        throw new RuntimeException(e);
+                                    }
+                                });
+                        msgLog.log(chatMessage.getMessage());
+                    }
                 }catch(IOException e){
-                    log.log("InputCallable->call: error while sending message from user: " + e + "\n");
+                    dbgLog.log("InputCallable->call: error while sending message from user: " + e + "\n");
                 }
         }
         return "";    }

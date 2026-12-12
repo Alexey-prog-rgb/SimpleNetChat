@@ -7,10 +7,17 @@ import java.io.IOException;
 // открывается для добавления сообщений
 public class Logger {
     private String logFileName;
+    private boolean useConsole = true;
 
 
     public Logger(String logFileName) {
         this.logFileName = logFileName;
+
+    }
+
+    public Logger(String logFileName, boolean useConsole) {
+        this.logFileName = logFileName;
+        this.useConsole = useConsole;
     }
 
     public void log(String message) {
@@ -18,7 +25,10 @@ public class Logger {
         boolean isExist = file.exists();
         try(FileWriter writer = new FileWriter(logFileName, isExist)){
             writer.append(message + "\n");
-            System.out.println(message);
+            writer.flush();
+            if(useConsole){
+                System.out.println(message);
+            }
         }catch(IOException ex){
             System.out.println(ex);
         }
